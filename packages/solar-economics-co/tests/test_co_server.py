@@ -38,6 +38,9 @@ async def test_lists_tools_with_docs_and_resources(session) -> None:  # type: ig
         "estimate_roi_co",
         "get_incentivos_fncer",
         "get_tarifa_referencia_sui",
+        "get_tarifa_chec",
+        "sync_boletin_tarifario",
+        "get_tarifa_boletin",
     }
     assert_tool_docs(tools.tools)
     resources = await session.list_resources()

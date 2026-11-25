@@ -7,6 +7,7 @@ from typing import Protocol, TypeVar
 
 from mcp.server.fastmcp import Context, FastMCP
 from mcp.server.session import ServerSession
+from solar_mcp_core.bulk import BulkStore
 from solar_mcp_core.config import DATOS_GOV_CO, NREL, SIMEM
 from solar_mcp_core.envelope import ToolResult
 from solar_mcp_core.errors import SourceUnavailable
@@ -22,8 +23,13 @@ from solar_mcp_economics_co.tools.get_precio_bolsa import get_precio_bolsa as _b
 from solar_mcp_economics_co.tools.get_precio_contratos_mc import (
     get_precio_contratos_mc as _contratos,
 )
+from solar_mcp_economics_co.tools.get_tarifa_boletin import get_tarifa_boletin as _boletin
+from solar_mcp_economics_co.tools.get_tarifa_chec import get_tarifa_chec as _chec
 from solar_mcp_economics_co.tools.get_tarifa_referencia_sui import (
     get_tarifa_referencia_sui as _sui,
+)
+from solar_mcp_economics_co.tools.sync_boletin_tarifario import (
+    sync_boletin_tarifario as _sync_boletin,
 )
 
 
@@ -32,12 +38,15 @@ class AppContext:
     simem: SolarHttpClient
     nrel: SolarHttpClient
     datosgovco: SolarHttpClient | None = None
+    store: BulkStore | None = None
 
     async def aclose(self) -> None:
         await self.simem.aclose()
         await self.nrel.aclose()
         if self.datosgovco is not None:
             await self.datosgovco.aclose()
+        if self.store is not None:
+            self.store.close()
 
 
 class EconomicsCoDeps(Protocol):
@@ -46,6 +55,7 @@ class EconomicsCoDeps(Protocol):
     simem: SolarHttpClient
     nrel: SolarHttpClient
     datosgovco: SolarHttpClient | None
+    store: BulkStore | None
 
 
 DepsT = TypeVar("DepsT", bound=EconomicsCoDeps)
@@ -58,6 +68,7 @@ def default_context() -> AppContext:
         simem=SolarHttpClient(SIMEM),
         nrel=SolarHttpClient(NREL),
         datosgovco=SolarHttpClient(DATOS_GOV_CO),
+        store=BulkStore(),
     )
 
 
@@ -160,6 +171,102 @@ def register_tools(mcp: FastMCP[DepsT]) -> None:
             anio=anio,
             periodo=periodo,
             propiedad_activos_pct=propiedad_activos_pct,
+        )
+
+    @mcp.tool()
+    async def get_tarifa_chec(
+        ctx: ToolContext,
+        mercado: str | None = None,
+        nivel_tension: int | None = None,
+        propiedad_activos_pct: int | None = None,
+        anio: int | None = None,
+        mes: int | None = None,
+        estrato: int | None = None,
+        clase: str | None = None,
+    ) -> ToolResult:
+        """CU, Cv y tarifa ACTUAL de CHEC (Caldas/Risaralda) desde datos.gov.co (c698-wqig).
+
+        Use this cuando el usuario esta en el mercado CHEC (Caldas, Risaralda: mercado "CHEC")
+        o Pereira (mercado "PEREIRA") y no tiene la factura: los datos llegan al ultimo mes
+        (a diferencia de get_tarifa_referencia_sui, que termina en 2023-06). Para otros
+        comercializadores use get_tarifa_referencia_sui (historico) o get_tarifa_boletin.
+        mercado default CHEC; nivel_tension 1-4 default 1; propiedad_activos_pct 0/50/100
+        default 100 (solo nivel 1); anio+mes opcionales (default = ultimo periodo). estrato 1-6
+        (residencial) o clase (comercial, industrial, oficial, provisional, alumbrado_publico,
+        area_comun, especial_educativo, especial_asistencial) agregan tarifa_cop_kwh y
+        factor_subsidio_contribucion (negativo = subsidio); estratos 1-3 incluyen
+        tarifa_sobre_subsistencia_cop_kwh. Medidor sencillo (tipomed S). Avisa si el ultimo
+        periodo tiene mas de 3 meses.
+
+        Example: get_tarifa_chec(estrato=4) -> periodo "2026-10", cu_cop_kwh 951.86,
+        cv_cop_kwh 121.90, componentes {g,t,d,c,pr,r}, tarifa_cop_kwh 951.86.
+
+        Units: precios y componentes en COP/kWh; factor_subsidio_contribucion como fraccion
+        del CU (-0.39 = 39 % de subsidio); periodo YYYY-MM.
+        """
+        return await _chec(
+            _sui_client(ctx.request_context.lifespan_context),
+            mercado=mercado,
+            nivel_tension=nivel_tension,
+            propiedad_activos_pct=propiedad_activos_pct,
+            anio=anio,
+            mes=mes,
+            estrato=estrato,
+            clase=clase,
+        )
+
+    @mcp.tool()
+    async def sync_boletin_tarifario(ctx: ToolContext, path: str) -> ToolResult:
+        """Carga el Boletin Tarifario trimestral de Superservicios (PDF local) al almacen local.
+
+        Use this antes de get_tarifa_boletin. El sitio de Superservicios bloquea las descargas
+        automaticas: el USUARIO debe descargar el PDF "Boletin Tarifario Energia Electrica" del
+        trimestre en un navegador y pasar su ruta local (path, archivo .pdf; no se aceptan URLs).
+        Extrae el CU promedio NT1 por mercado (Tabla 13), el Cv por comercializador y mercado
+        (Tablas 34-37) y el listado de comercializadores (Tablas 3-6), de este trimestre y del
+        anterior. Si una validacion falla no se guarda nada. Volver a cargar el mismo trimestre
+        lo reemplaza; los demas trimestres se conservan.
+
+        Example: sync_boletin_tarifario(path="C:/Users/yo/Downloads/Boletin-Tarifario-Energia-
+        electrica-primer-trimestre-2026.pdf") -> trimestre "2026-T1", n_mercados_cu, n_filas_cv.
+
+        Units: n_* son conteos; trimestre YYYY-Tn; mes_representativo YYYY-MM (ultimo mes).
+        """
+        return await _sync_boletin(ctx.request_context.lifespan_context.store, path=path)
+
+    @mcp.tool()
+    async def get_tarifa_boletin(
+        ctx: ToolContext,
+        comercializador: str | None = None,
+        id_empresa: str | None = None,
+        mercado: str | None = None,
+        trimestre: str | None = None,
+    ) -> ToolResult:
+        """CU del mercado (NT1) y Cv del comercializador del Boletin Tarifario trimestral.
+
+        Use this para tarifas RECIENTES (trimestre del boletin cargado) de cualquier
+        comercializador del pais cuando el usuario no tiene la factura: requiere haber corrido
+        sync_boletin_tarifario con el PDF descargado por el usuario (si no, avisa como). Para CHEC
+        (Caldas/Pereira) get_tarifa_chec da datos mensuales; get_tarifa_referencia_sui es historico
+        (hasta 2023-06). comercializador: nombre o sigla (sin tildes ni mayusculas; coincidencia
+        exacta gana; si es ambiguo se listan candidatos) o id_empresa. Si tiene varios mercados y
+        no se da mercado, se listan todos con sus valores y cv/cu quedan null (pregunte al
+        usuario). trimestre "YYYY-Tn" default = el ultimo cargado. El cu es el promedio NT1 del
+        MERCADO (todos sus operadores de red), no especifico del comercializador; cv es el
+        componente de comercializacion. Incluye el valor del trimestre anterior del mismo boletin.
+
+        Example: get_tarifa_boletin(comercializador="chec") -> mercados Caldas y Pereira;
+        con mercado="Caldas": periodo "2026-T1", cu_cop_kwh 850.19, cv_cop_kwh 185.29 y
+        cu_previo/cv_previo del 2025-T4.
+
+        Units: cu_cop_kwh y cv_cop_kwh en COP/kWh; periodo YYYY-Tn; mes_representativo YYYY-MM.
+        """
+        return await _boletin(
+            ctx.request_context.lifespan_context.store,
+            comercializador=comercializador,
+            id_empresa=id_empresa,
+            mercado=mercado,
+            trimestre=trimestre,
         )
 
     @mcp.tool()
@@ -345,9 +452,12 @@ def create_server(context_factory: Callable[[], AppContext] | None = None) -> Fa
             "(precio de bolsa) and monthly long-term contract price (MC), plus a CREG 174 "
             "AGPE (<=100 kW) solar bill-balance estimate, a 25-year ROI estimate and the FNCER "
             "tax-incentive table. The user's invoice CU and Cv are the preferred tariff input; "
-            "get_tarifa_referencia_sui offers a STALE fallback (Superservicios SUI data on "
-            "datos.gov.co only up to 2023-06) and the estimators accept comercializador to use "
-            "it for whichever of CU/Cv is missing. Every tool returns "
+            "get_tarifa_boletin gives the latest quarterly Superservicios bulletin CU/Cv for any "
+            "comercializador once the user downloads the bulletin PDF in a browser and "
+            "sync_boletin_tarifario loads it; get_tarifa_referencia_sui offers a STALE fallback "
+            "(Superservicios SUI data on datos.gov.co only up to 2023-06) and the estimators "
+            "accept comercializador to use it for whichever of CU/Cv is missing. "
+            "Every tool returns "
             "data + units + source + assumptions + warnings; read the assumptions before "
             "quoting numbers."
         ),
