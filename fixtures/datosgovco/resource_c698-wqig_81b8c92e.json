@@ -1,0 +1,38 @@
+{
+  "hand_authored": false,
+  "key": "https://www.datos.gov.co/resource/c698-wqig.json?%24limit=200&%24select=claseservicio_codigo%2Cclaseservicio_estrato%2Ccostounitariotarifa_rangoconsumo%2Ccostounitariotarifa_cu%2Ccostounitariotarifa_subcon%2Ccostounitariotarifa_valor_tarifa%2Ccostounitariotarifa_generacion%2Ccostounitariotarifa_transmision%2Ccostounitariotarifa_distribucion%2Ccostounitariotarifa_comercializacion%2Ccostounitariotarifa_perdidas%2Ccostounitariotarifa_restricciones&%24where=mercado_nombre%3D%27CHEC%27+AND+nivel_tension_codigo%3D%271%27+AND+modalidadcobro_propiedad%3D%27100%25+OR%27+AND+costounitariotarifa_tipomed%3D%27S%27+AND+costounitariotarifa_ano%3D%272026%27+AND+costounitariotarifa_mes%3D%2710%27+AND+claseservicio_codigo%3D%27RS%27+AND+claseservicio_estrato%3D%272%27",
+  "response": {
+    "headers": {},
+    "json": [
+      {
+        "claseservicio_codigo": "RS",
+        "claseservicio_estrato": "2",
+        "costounitariotarifa_comercializacion": "121.9034",
+        "costounitariotarifa_cu": "951.8601",
+        "costounitariotarifa_distribucion": "297.8785",
+        "costounitariotarifa_generacion": "367.3435",
+        "costounitariotarifa_perdidas": "67.3761",
+        "costounitariotarifa_rangoconsumo": "1",
+        "costounitariotarifa_restricciones": "47.7158",
+        "costounitariotarifa_subcon": "-.3945117",
+        "costounitariotarifa_transmision": "49.6428",
+        "costounitariotarifa_valor_tarifa": "576.3402"
+      },
+      {
+        "claseservicio_codigo": "RS",
+        "claseservicio_estrato": "2",
+        "costounitariotarifa_comercializacion": "121.9034",
+        "costounitariotarifa_cu": "951.8601",
+        "costounitariotarifa_distribucion": "297.8785",
+        "costounitariotarifa_generacion": "367.3435",
+        "costounitariotarifa_perdidas": "67.3761",
+        "costounitariotarifa_rangoconsumo": "2",
+        "costounitariotarifa_restricciones": "47.7158",
+        "costounitariotarifa_subcon": ".0000000",
+        "costounitariotarifa_transmision": "49.6428",
+        "costounitariotarifa_valor_tarifa": "951.8601"
+      }
+    ],
+    "status": 200
+  }
+}

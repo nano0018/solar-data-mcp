@@ -1,0 +1,914 @@
+{
+  "hand_authored": false,
+  "key": "https://www.datos.gov.co/resource/c698-wqig.json?%24group=costounitariotarifa_ano%2Ccostounitariotarifa_mes&%24limit=1000&%24select=costounitariotarifa_ano%2Ccostounitariotarifa_mes&%24where=mercado_nombre%3D%27CHEC%27+AND+nivel_tension_codigo%3D%271%27+AND+modalidadcobro_propiedad%3D%27100%25+OR%27+AND+costounitariotarifa_tipomed%3D%27S%27",
+  "response": {
+    "headers": {},
+    "json": [
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2026",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2026",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2026",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2026",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2026",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2026",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2018",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2026",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2016",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2026",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2026",
+        "costounitariotarifa_mes": "6"
+      },
+      {
+        "costounitariotarifa_ano": "2022",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2017",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2026",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2015",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2012",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2020",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2024",
+        "costounitariotarifa_mes": "12"
+      },
+      {
+        "costounitariotarifa_ano": "2021",
+        "costounitariotarifa_mes": "3"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2013",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2025",
+        "costounitariotarifa_mes": "4"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2023",
+        "costounitariotarifa_mes": "9"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "8"
+      },
+      {
+        "costounitariotarifa_ano": "2019",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "1"
+      },
+      {
+        "costounitariotarifa_ano": "2011",
+        "costounitariotarifa_mes": "7"
+      },
+      {
+        "costounitariotarifa_ano": "2008",
+        "costounitariotarifa_mes": "10"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "11"
+      },
+      {
+        "costounitariotarifa_ano": "2009",
+        "costounitariotarifa_mes": "2"
+      },
+      {
+        "costounitariotarifa_ano": "2014",
+        "costounitariotarifa_mes": "5"
+      },
+      {
+        "costounitariotarifa_ano": "2010",
+        "costounitariotarifa_mes": "11"
+      }
+    ],
+    "status": 200
+  }
+}
