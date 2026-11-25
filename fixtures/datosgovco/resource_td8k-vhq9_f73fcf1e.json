@@ -1,0 +1,20 @@
+{
+  "hand_authored": false,
+  "key": "https://www.datos.gov.co/resource/td8k-vhq9.json?%24limit=500&%24select=car_t1669_id_mercado%2Cgm%2Ctm%2Cprnm%2Cdnm%2Ccvm%2Crm%2Ccuvm&%24where=id_empresa%3D%27597%27+AND+carg_horar%3D%274%27+AND+nt_prop%3D%271-100%27+AND+car_carg_ano%3D%272023%27+AND+car_carg_periodo%3D%276%27",
+  "response": {
+    "headers": {},
+    "json": [
+      {
+        "car_t1669_id_mercado": "176",
+        "cuvm": "831.3401",
+        "cvm": "68.7061",
+        "dnm": "254.3305",
+        "gm": "372.1477",
+        "prnm": "70.5921",
+        "rm": "14.8608",
+        "tm": "50.7029"
+      }
+    ],
+    "status": 200
+  }
+}

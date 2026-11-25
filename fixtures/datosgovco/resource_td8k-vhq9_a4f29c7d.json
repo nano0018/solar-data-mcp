@@ -1,0 +1,34 @@
+{
+  "hand_authored": false,
+  "key": "https://www.datos.gov.co/resource/td8k-vhq9.json?%24group=car_carg_ano%2Ccar_carg_periodo&%24limit=500&%24select=car_carg_ano%2Ccar_carg_periodo&%24where=id_empresa%3D%272322%27+AND+carg_horar%3D%274%27+AND+nt_prop%3D%271-100%27",
+  "response": {
+    "headers": {},
+    "json": [
+      {
+        "car_carg_ano": "2023",
+        "car_carg_periodo": "1"
+      },
+      {
+        "car_carg_ano": "2023",
+        "car_carg_periodo": "4"
+      },
+      {
+        "car_carg_ano": "2023",
+        "car_carg_periodo": "3"
+      },
+      {
+        "car_carg_ano": "2023",
+        "car_carg_periodo": "2"
+      },
+      {
+        "car_carg_ano": "2023",
+        "car_carg_periodo": "5"
+      },
+      {
+        "car_carg_ano": "2023",
+        "car_carg_periodo": "6"
+      }
+    ],
+    "status": 200
+  }
+}

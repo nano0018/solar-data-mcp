@@ -1,0 +1,15 @@
+{
+  "hand_authored": false,
+  "key": "https://www.datos.gov.co/resource/4is2-3nif.json?%24limit=5&%24select=tarifa_cfjm%2Ctarifa_nivel1_100_or%2Cporcentaje_sub100_or&%24where=id_empresa%3D%272322%27+AND+car_t1668_id_mercado%3D%27158%27+AND+car_carg_ano%3D%272023%27+AND+car_carg_periodo%3D%276%27+AND+cargo_horario%3D%274%27+AND+estrato_sector%3D%278%27",
+  "response": {
+    "headers": {},
+    "json": [
+      {
+        "porcentaje_sub100_or": "0.0",
+        "tarifa_cfjm": "13504.668",
+        "tarifa_nivel1_100_or": "778.6636"
+      }
+    ],
+    "status": 200
+  }
+}
