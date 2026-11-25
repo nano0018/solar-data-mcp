@@ -15,7 +15,7 @@ from solar_mcp_core.envelope import (
     composite_source_ref,
     user_audit_entry,
 )
-from solar_mcp_core.errors import BadInput
+from solar_mcp_core.errors import BadInput, SourceUnavailable
 from solar_mcp_core.http import SolarHttpClient
 from solar_mcp_nrel.models import SystemSpec
 from solar_mcp_nrel.tools.estimate_production import estimate_production
@@ -24,6 +24,7 @@ from solar_mcp_economics_co import creg174
 from solar_mcp_economics_co.models import bogota_today
 from solar_mcp_economics_co.tools.get_precio_bolsa import get_precio_bolsa
 from solar_mcp_economics_co.tools.get_precio_contratos_mc import get_precio_contratos_mc
+from solar_mcp_economics_co.tools.get_tarifa_referencia_sui import get_tarifa_referencia_sui
 
 SCREENING_CAVEAT = (
     "Estimación de pre-factibilidad; no reemplaza un estudio de conexión ni la liquidación "
@@ -53,8 +54,6 @@ def _validate(
     system_capacity_kw: float,
     annual_consumption_kwh: float | None,
     monthly_consumption_kwh: list[float] | None,
-    cu: float,
-    cv: float,
     autoconsumo_pct: float | None,
     sector: str,
     valoracion: str,
@@ -92,12 +91,6 @@ def _validate(
             raise BadInput(
                 field="monthly_consumption_kwh", value=monthly_consumption_kwh, allowed="sum > 0"
             )
-    if cu <= 0:
-        raise BadInput(field="cu_cop_kwh", value=cu, allowed="> 0 (COP/kWh, from the invoice)")
-    if cv < 0 or cv >= cu:
-        raise BadInput(
-            field="cv_cop_kwh", value=cv, allowed=f">= 0 and < cu_cop_kwh ({cu}) (COP/kWh)"
-        )
     if autoconsumo_pct is not None and not 0 <= autoconsumo_pct <= 100:
         raise BadInput(field="autoconsumo_pct", value=autoconsumo_pct, allowed="0 to 100")
     if sector not in DEFAULT_AUTOCONSUMO_PCT:
@@ -108,6 +101,86 @@ def _validate(
         raise BadInput(field="precio_tipo2_cop_kwh", value=precio_override, allowed=">= 0")
 
 
+def _check_tariff(cu: float | None, cv: float | None) -> None:
+    """Validate whichever of CU / Cv is known; the cv < cu rule needs both."""
+    if cu is not None and cu <= 0:
+        raise BadInput(field="cu_cop_kwh", value=cu, allowed="> 0 (COP/kWh, from the invoice)")
+    if cv is not None and cv < 0:
+        raise BadInput(field="cv_cop_kwh", value=cv, allowed=">= 0 (COP/kWh)")
+    if cu is not None and cv is not None and cv >= cu:
+        raise BadInput(
+            field="cv_cop_kwh", value=cv, allowed=f">= 0 and < cu_cop_kwh ({cu}) (COP/kWh)"
+        )
+
+
+async def _resolve_tariff(
+    sui_client: SolarHttpClient | None,
+    *,
+    cu: float | None,
+    cv: float | None,
+    comercializador: str | None,
+    nivel_tension: int | None,
+    id_mercado: str | int | None,
+    today: date,
+    assumptions: list[str],
+    warnings: list[str],
+    audit: list[dict[str, str]],
+) -> tuple[float, float]:
+    """User-supplied CU/Cv always win; only the missing one(s) come from the SUI reference."""
+    if cu is not None and cv is not None:
+        audit.append(user_audit_entry("tarifa_cu_cv"))
+        if comercializador is not None:
+            assumptions.append("comercializador ignored: cu_cop_kwh and cv_cop_kwh were provided")
+        return cu, cv
+    if comercializador is None or not comercializador.strip():
+        raise BadInput(
+            field="cu_cop_kwh/cv_cop_kwh/comercializador",
+            value=f"{cu}/{cv}/{comercializador}",
+            allowed=(
+                "provide cu_cop_kwh and cv_cop_kwh from the invoice, or comercializador to use "
+                "the SUI 2023 reference"
+            ),
+        )
+    if sui_client is None:
+        raise SourceUnavailable("datosgovco", "no datos.gov.co client configured for SUI lookup")
+    ref = await get_tarifa_referencia_sui(
+        sui_client,
+        comercializador=comercializador,
+        nivel_tension=nivel_tension,
+        id_mercado=id_mercado,
+        today=today,
+    )
+    if ref.data["id_mercado"] is None:
+        listing = ", ".join(m["id_mercado"] for m in ref.data["mercados"])
+        raise BadInput(
+            field="id_mercado",
+            value=id_mercado,
+            allowed=(
+                f"one of the mercados of {ref.data['empresa']}: {listing} "
+                "(ask the user for their market or use the invoice CU and Cv)"
+            ),
+        )
+    where = f"for {ref.data['empresa']}, {ref.data['periodo']}"
+    assumptions.extend(f"tarifa: {line}" for line in ref.assumptions)
+    warnings.extend(w for w in ref.warnings if w not in warnings)
+    values: list[float] = []
+    for name, given, component in (
+        ("cu_cop_kwh", cu, "tarifa_cu"),
+        ("cv_cop_kwh", cv, "tarifa_cv"),
+    ):
+        if given is not None:
+            audit.append(user_audit_entry(component))
+            values.append(given)
+            continue
+        ref_value = ref.data[name]
+        if ref_value is None:
+            raise SourceUnavailable("datosgovco", f"SUI has no {name} value {where}")
+        values.append(float(ref_value))
+        assumptions.append(f"{name} not provided; using SUI reference {float(ref_value):g} {where}")
+        audit.append(audit_entry(component, ref.source))
+    return values[0], values[1]
+
+
 async def estimate_balance_agpe(
     nrel_client: SolarHttpClient,
     simem_client: SolarHttpClient,
@@ -115,8 +188,12 @@ async def estimate_balance_agpe(
     lat: float,
     lon: float,
     system_capacity_kw: float,
-    cu_cop_kwh: float,
-    cv_cop_kwh: float,
+    cu_cop_kwh: float | None = None,
+    cv_cop_kwh: float | None = None,
+    comercializador: str | None = None,
+    nivel_tension: int | None = None,
+    id_mercado: str | int | None = None,
+    sui_client: SolarHttpClient | None = None,
     tilt_deg: float | None = None,
     azimuth_deg: float | None = None,
     annual_consumption_kwh: float | None = None,
@@ -141,13 +218,26 @@ async def estimate_balance_agpe(
         system_capacity_kw=system_capacity_kw,
         annual_consumption_kwh=annual_consumption_kwh,
         monthly_consumption_kwh=monthly_consumption_kwh,
-        cu=cu_cop_kwh,
-        cv=cv_cop_kwh,
         autoconsumo_pct=autoconsumo_pct,
         sector=sector,
         valoracion=valoracion_tipo2,
         precio_override=precio_tipo2_cop_kwh,
     )
+    _check_tariff(cu_cop_kwh, cv_cop_kwh)
+    now = today if today is not None else bogota_today()
+    cu_cop_kwh, cv_cop_kwh = await _resolve_tariff(
+        sui_client,
+        cu=cu_cop_kwh,
+        cv=cv_cop_kwh,
+        comercializador=comercializador,
+        nivel_tension=nivel_tension,
+        id_mercado=id_mercado,
+        today=now,
+        assumptions=assumptions,
+        warnings=warnings,
+        audit=audit,
+    )
+    _check_tariff(cu_cop_kwh, cv_cop_kwh)
     if autoconsumo_pct is None:
         autoconsumo_pct = DEFAULT_AUTOCONSUMO_PCT[sector]
         assumptions.append(
@@ -164,8 +254,6 @@ async def estimate_balance_agpe(
         )
     else:
         consumption = [float(v) for v in monthly_consumption_kwh]
-
-    now = today if today is not None else bogota_today()
 
     # 1. Production (as a library).
     production = await estimate_production(
@@ -189,7 +277,6 @@ async def estimate_balance_agpe(
         assumptions.extend(price_lines)
         audit.append(price_audit)
         valoracion_label = valoracion_tipo2
-    audit.append(user_audit_entry("tarifa_cu_cv"))
 
     # 3. Engine.
     tariff = creg174.Tariff(
@@ -240,12 +327,20 @@ async def estimate_balance_agpe(
             "anual.pct_cobertura": units.PERCENT,
             "anual.precio_tipo2_cop_kwh": units.COP_PER_KWH,
             "anual.valoracion_tipo2": units.LABEL,
+            "cu_cop_kwh": units.COP_PER_KWH,
+            "cv_cop_kwh": units.COP_PER_KWH,
             "audit_trail[].component": units.LABEL,
             "audit_trail[].retrieved_at": units.ISO_DATE,
         }
     )
     return ToolResult(
-        data={"mensual": mensual, "anual": anual, "audit_trail": audit},
+        data={
+            "mensual": mensual,
+            "anual": anual,
+            "cu_cop_kwh": cu_cop_kwh,
+            "cv_cop_kwh": cv_cop_kwh,
+            "audit_trail": audit,
+        },
         units=unit_map,
         source=composite_source_ref(),
         assumptions=assumptions,
