@@ -31,6 +31,8 @@ async def test_lists_tools_with_docs_and_resources(session) -> None:  # type: ig
         "get_precio_bolsa",
         "get_precio_contratos_mc",
         "estimate_balance_agpe",
+        "estimate_roi_co",
+        "get_incentivos_fncer",
     }
     assert_tool_docs(tools.tools)
     resources = await session.list_resources()
