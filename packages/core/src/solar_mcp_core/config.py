@@ -132,9 +132,21 @@ SOLARTRACE = SourceConfig(
     docs_url="https://maps.nlr.gov/solarTRACE/",
 )
 
+SIMEM = SourceConfig(
+    name="simem",
+    base_url="https://www.simem.co",
+    auth_style="none",
+    rate_limit_per_hour=600,
+    cache_ttl_seconds=86400,
+    license_note="XM S.A. E.S.P. — SiMEM datos públicos, sin llave",
+    docs_url="https://www.simem.co/recursos/Documentacion%20API%20SIMEM.pdf",
+    ping_path="/backend-files/api/PublicData",
+    ping_params={"datasetid": "A8F4C0", "startdate": "2026-10-01", "enddate": "2026-10-31"},
+)
+
 SOURCES: dict[str, SourceConfig] = {
     config.name: config
-    for config in (NREL, OPENEI, EIA, DSIRE, USPVDB, AHJ, TRACKING_THE_SUN, SOLARTRACE)
+    for config in (NREL, OPENEI, EIA, DSIRE, USPVDB, AHJ, TRACKING_THE_SUN, SOLARTRACE, SIMEM)
 }
 
 

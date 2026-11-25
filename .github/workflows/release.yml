@@ -13,6 +13,8 @@ on:
 
 jobs:
   release:
+    # Fork guard: only the upstream repo may publish under these PyPI names.
+    if: github.repository == 'hoodsy/solar-data-mcp'
     runs-on: ubuntu-latest
     environment: pypi
     permissions:

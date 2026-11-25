@@ -1,0 +1,1264 @@
+{
+  "hand_authored": false,
+  "key": "https://www.simem.co/backend-files/api/PublicData?datasetid=EC6945&enddate=2026-11-20&startdate=2026-11-20",
+  "response": {
+    "headers": {},
+    "json": {
+      "parameters": {
+        "columnDestinyName": null,
+        "endDate": "2026-11-20",
+        "idDataset": "EC6945",
+        "startDate": "2026-11-20",
+        "values": []
+      },
+      "result": {
+        "columns": [
+          {
+            "dataType": "texto",
+            "description": "C\u00f3digo de la variable",
+            "nameColumn": "CodigoVariable"
+          },
+          {
+            "dataType": "decimal",
+            "description": "Valor de la variable (escala de 4 cifras)",
+            "nameColumn": "Valor"
+          },
+          {
+            "dataType": "texto",
+            "description": "Unidad de medida en la que se encuentra la variable",
+            "nameColumn": "UnidadMedida"
+          },
+          {
+            "dataType": "texto",
+            "description": "Versi\u00f3n de la liquidaci\u00f3n",
+            "nameColumn": "Version"
+          },
+          {
+            "dataType": "fecha hora",
+            "description": "Fecha y hora de representaci\u00f3n del dato",
+            "nameColumn": "FechaHora"
+          },
+          {
+            "dataType": "texto",
+            "description": "C\u00f3digo de duraci\u00f3n de la variable en formato ISO8601",
+            "nameColumn": "CodigoDuracion"
+          }
+        ],
+        "filterDate": "FechaHora",
+        "idDataset": "EC6945",
+        "metadata": {
+          "category": "Precio de bolsa horario",
+          "creationDate": "2023-10-02 21:36:52",
+          "description": "Precio de bolsa horario nacional, internacional y TIE",
+          "entity": "XM",
+          "granularity": "Horaria",
+          "historicData": "NA",
+          "lastUpdate": "2026-11-25 04:41:00",
+          "nextUpdateDate": "2026-11-26 04:00:00",
+          "periodicity": "Diaria",
+          "private": false,
+          "ultimaNovedad": null
+        },
+        "name": "Precio de bolsa horario",
+        "records": [
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 11:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 473.8315,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 07:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0534,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 03:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 470.6515,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 16:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1764,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 16:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1764,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 23:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 611.1588,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 02:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0534,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 17:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1764,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 21:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1764,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 15:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1764,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 22:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1888,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 01:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 410.9825,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 23:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 611.1464,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 11:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0658,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 05:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 533.1045,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 16:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1888,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 15:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1888,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 02:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 431.8445,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 09:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0658,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 09:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0534,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 14:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 623.5528,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 20:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9545,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 04:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 486.2275,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 06:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3388,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 08:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8734,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 01:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 422.0664,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 08:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8858,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 22:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9545,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 09:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0534,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 10:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 470.6515,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 13:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3264,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 22:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1764,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 21:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9545,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 20:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1146.8594,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 19:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1295.3044,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 08:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 470.6515,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 07:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 470.6515,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 18:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1943.0714,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 18:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1952.8495,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 18:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1943.0714,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 18:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1943.0838,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 13:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3388,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 03:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8858,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 01:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 422.0664,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 11:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0534,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 08:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8734,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 12:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3388,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 21:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1764,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 20:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1146.8718,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 06:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3264,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 19:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1295.3168,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 05:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3388,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 19:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1305.0689,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 07:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0534,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 04:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3264,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 23:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 620.9109,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 16:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9545,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 12:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3264,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 01:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 422.0788,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 20:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9409,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 10:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8858,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 04:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3388,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 03:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8858,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 15:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9545,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 06:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3264,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 13:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 533.1045,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 20:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1146.8594,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 06:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 533.1045,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 18:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1943.0838,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 04:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3388,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 12:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 533.1045,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 22:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1888,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 22:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9409,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 14:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 623.5404,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 21:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1888,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 15:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1888,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 19:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1305.0825,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 00:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 389.0014,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 10:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8734,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 09:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0658,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 01:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 410.9689,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 14:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 633.3049,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 07:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0658,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 21:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1888,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 10:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 470.6379,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 12:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 533.0909,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 06:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 533.0909,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 00:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 389.0138,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 00:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 389.0138,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 14:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 633.3185,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 11:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0658,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 23:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 611.1588,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 04:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 486.2139,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 07:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0658,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 09:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 473.8179,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 13:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 533.0909,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 07:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 470.6379,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 14:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 623.5528,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 17:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1764,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 13:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3388,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 08:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8858,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 05:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3388,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 19:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1295.3044,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 02:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0658,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 02:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0534,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 17:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9409,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 23:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 611.1464,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 16:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9409,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 05:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3264,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 17:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1888,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 10:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8734,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 01:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 422.0788,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 17:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9545,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 00:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 398.7659,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 09:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 473.8315,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 23:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 620.9245,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 05:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3264,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 19:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1295.3168,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 03:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8734,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 18:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1952.8359,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 11:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 473.8179,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 15:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9409,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 15:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1764,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 13:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3264,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 22:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1764,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 02:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0658,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 02:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 431.8309,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 10:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8858,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 08:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 470.6379,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 11:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 464.0534,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 04:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3264,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 16:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1888,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 14:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 623.5404,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 03:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 470.6379,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 00:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 398.7795,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 17:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 824.1888,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 05:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 533.0909,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 03:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 460.8734,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 00:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 389.0014,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 12:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3388,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Nal",
+            "FechaHora": "2026-11-20 21:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 833.9409,
+            "Version": "TX1"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 20:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 1146.8718,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Int",
+            "FechaHora": "2026-11-20 06:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3388,
+            "Version": "TX2"
+          },
+          {
+            "CodigoDuracion": "PT1H",
+            "CodigoVariable": "PB_Tie",
+            "FechaHora": "2026-11-20 12:00:00",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 523.3264,
+            "Version": "TX1"
+          }
+        ],
+        "tags": [
+          {
+            "estado": true,
+            "id": "424c872a-2f07-4ae8-ba19-4f8891c68d88",
+            "name": "Precios horarios"
+          },
+          {
+            "estado": true,
+            "id": "8c2c21d5-e2c4-45d4-b818-6642f63babf5",
+            "name": "Precios"
+          },
+          {
+            "estado": true,
+            "id": "840bfc4a-228f-4781-a290-aab4c3c4e950",
+            "name": "Precio de Bolsa"
+          },
+          {
+            "estado": true,
+            "id": "551395c9-c094-413a-a029-deadb59b926f",
+            "name": "SIMEM"
+          }
+        ],
+        "variables": [
+          {
+            "description": " precio de bolsa TIE (Ecuador)",
+            "measurementUnit": "COP/kWh",
+            "variableCode": "PB_Tie",
+            "variableName": "Precio de bolsa TIE"
+          },
+          {
+            "description": "Precio de bolsa nacional",
+            "measurementUnit": "COP/kWh",
+            "variableCode": "PB_Nal",
+            "variableName": "Precio de bolsa nacional"
+          },
+          {
+            "description": "Precio de bolsa internacional",
+            "measurementUnit": "COP/kWh",
+            "variableCode": "PB_Int",
+            "variableName": "Precio de bolsa internacional"
+          }
+        ]
+      },
+      "success": true
+    },
+    "status": 200
+  }
+}

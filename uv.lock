@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -14,6 +14,7 @@ members = [
     "solar-data-mcp",
     "solar-data-mcp-core",
     "solar-data-mcp-economics",
+    "solar-data-mcp-economics-co",
     "solar-data-mcp-forecast",
     "solar-data-mcp-market",
     "solar-data-mcp-nrel",
@@ -1120,6 +1121,25 @@ requires-dist = [
     { name = "pydantic", specifier = ">=2.7,<3" },
     { name = "solar-data-mcp-core", editable = "packages/core" },
     { name = "solar-data-mcp-nrel", editable = "packages/nrel-solar" },
+]
+
+[[package]]
+name = "solar-data-mcp-economics-co"
+version = "0.1.0"
+source = { editable = "packages/solar-economics-co" }
+dependencies = [
+    { name = "httpx" },
+    { name = "mcp" },
+    { name = "pydantic" },
+    { name = "solar-data-mcp-core" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "httpx", specifier = ">=0.27,<1" },
+    { name = "mcp", specifier = ">=1.26,<2" },
+    { name = "pydantic", specifier = ">=2.7,<3" },
+    { name = "solar-data-mcp-core", editable = "packages/core" },
 ]
 
 [[package]]

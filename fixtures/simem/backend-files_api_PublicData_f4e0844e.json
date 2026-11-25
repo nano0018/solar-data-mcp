@@ -1,0 +1,156 @@
+{
+  "hand_authored": false,
+  "key": "https://www.simem.co/backend-files/api/PublicData?datasetid=A8F4C0&enddate=2026-10-31&startdate=2026-09-01",
+  "response": {
+    "headers": {},
+    "json": {
+      "parameters": {
+        "columnDestinyName": null,
+        "endDate": "2026-10-31",
+        "idDataset": "A8F4C0",
+        "startDate": "2026-09-01",
+        "values": []
+      },
+      "result": {
+        "columns": [
+          {
+            "dataType": "texto",
+            "description": "C\u00f3digo de la variable",
+            "nameColumn": "CodigoVariable"
+          },
+          {
+            "dataType": "decimal",
+            "description": "Valor de la variable (escala de 4 cifras)",
+            "nameColumn": "Valor"
+          },
+          {
+            "dataType": "texto",
+            "description": "Unidad de medida en la que se encuentra la variable",
+            "nameColumn": "UnidadMedida"
+          },
+          {
+            "dataType": "fecha",
+            "description": "Fecha de inicio del dato",
+            "nameColumn": "FechaInicio"
+          },
+          {
+            "dataType": "texto",
+            "description": "Versi\u00f3n de la liquidaci\u00f3n",
+            "nameColumn": "Version"
+          },
+          {
+            "dataType": "texto",
+            "description": "C\u00f3digo de duraci\u00f3n de la variable en formato ISO8601",
+            "nameColumn": "CodigoDuracion"
+          }
+        ],
+        "filterDate": "FechaInicio",
+        "idDataset": "A8F4C0",
+        "metadata": {
+          "category": "Costo promedio ponderado en contratos de largo plazo MC",
+          "creationDate": "2025-06-04 11:20:33",
+          "description": "Costo promedio de contratos del Mercado Regulado calculado por el ASIC que es usado para el c\u00e1lculo de la componente G (Generaci\u00f3n)",
+          "entity": "XM",
+          "granularity": "Mensual",
+          "historicData": "NA",
+          "lastUpdate": "2026-11-24 06:35:43",
+          "nextUpdateDate": "2026-11-25 06:00:00",
+          "periodicity": "Mensual",
+          "private": false,
+          "ultimaNovedad": {
+            "descripcion": "Como parte del proceso de mejora continua en la actualizaci\u00f3n y consulta de variables relacionadas con el Mercado de Energ\u00eda Mayorista y la operaci\u00f3n del Sistema Interconectado Nacional, SIMEM informa que a partir del 2026-06-30 quedar\u00e1n finalizados los siguientes conjuntos de datos:  \u2022\tDatos soporte del proceso de Demandas por C\u00f3digo sic agente, Mercado comercializaci\u00f3n, Sistema transmisi\u00f3n, versi\u00f3n y horaria \u2022\tDatos soporte del proceso de Contratos por C\u00f3digo sic agente, Recurso, versi\u00f3n y horaria \u2022\tDatos soporte del proceso de liquidaci\u00f3n por versi\u00f3n y diaria \u2022\tDatos soporte del proceso de Demandas por Recurso, versi\u00f3n y diaria \u2022\tDatos soporte del proceso de liquidaci\u00f3n por C\u00f3digo sic agente, Recurso, Tipo combustible, versi\u00f3n y mensual \u2022\tCostoServiciosASICCND \u2022\tDatos soporte del proceso de liquidaci\u00f3n por Recurso, versi\u00f3n y horaria \u2022\tDatos soporte del proceso de Demandas por Recurso, versi\u00f3n y horaria \u2022\tDatos soporte del proceso de liquidaci\u00f3n por Recurso, versi\u00f3n y diaria \u2022\tDatos soporte del proceso de Demandas por versi\u00f3n y diaria \u2022\tCosto promedio ponderado en contratos de largo plazo MC \u2022\tDatos soporte del proceso de liquidaci\u00f3n por descripci\u00f3n convocatoria, C\u00f3digo convocatoria subasta, Fecha asignaci\u00f3n subasta, versi\u00f3n y mensual \u2022\tDatos soporte del proceso de Contratos por Recurso, versi\u00f3n y diaria \u2022\tDatos soporte del proceso de liquidaci\u00f3n por versi\u00f3n y mensual",
+            "fechaPublicacion": "2026-06-17",
+            "subtitulo": "Finalizaci\u00f3n de conjunto de datos con corte al 2026-06-30",
+            "titulo": "Finalizaci\u00f3n de conjunto de datos con corte al 2026-06-30",
+            "urlNovedad": "https://www.simem.co/pages/novedadesDetalle;id=4A4AC48E-F005-446A-7DFB-08DECCA14937"
+          }
+        },
+        "name": "Costo promedio ponderado en contratos de largo plazo MC",
+        "records": [
+          {
+            "CodigoDuracion": "P1M",
+            "CodigoVariable": "PrecioPromPonContratos",
+            "FechaInicio": "2026-10-01",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 332.215,
+            "Version": "TXF"
+          },
+          {
+            "CodigoDuracion": "P1M",
+            "CodigoVariable": "PrecioPromPonContratos",
+            "FechaInicio": "2026-10-01",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 330.0899,
+            "Version": "TXR"
+          },
+          {
+            "CodigoDuracion": "P1M",
+            "CodigoVariable": "PrecioPromPonContratos",
+            "FechaInicio": "2026-09-01",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 329.0901,
+            "Version": "TXF"
+          },
+          {
+            "CodigoDuracion": "P1M",
+            "CodigoVariable": "PrecioPromPonContratos",
+            "FechaInicio": "2026-09-01",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 329.0811,
+            "Version": "TX3"
+          },
+          {
+            "CodigoDuracion": "P1M",
+            "CodigoVariable": "PrecioPromPonContratos",
+            "FechaInicio": "2026-09-01",
+            "UnidadMedida": "COP/kWh",
+            "Valor": 325.3763,
+            "Version": "TXR"
+          }
+        ],
+        "tags": [
+          {
+            "estado": true,
+            "id": "867d906b-6344-41b4-a7bb-1a37e61055f8",
+            "name": "MC"
+          },
+          {
+            "estado": true,
+            "id": "18411223-6334-4418-8e4c-298ef8c75961",
+            "name": "Mercado regulado"
+          },
+          {
+            "estado": true,
+            "id": "5c2ececd-cdc7-4d42-9fc1-3a87b74d00f9",
+            "name": "ASIC"
+          },
+          {
+            "estado": true,
+            "id": "52942d6b-f03e-4c4f-a6df-597ab5a8dc77",
+            "name": "Contratos"
+          },
+          {
+            "estado": true,
+            "id": "d0ffc5bc-8783-4114-9574-8ec755d34708",
+            "name": "Largo Plazo"
+          },
+          {
+            "estado": true,
+            "id": "551395c9-c094-413a-a029-deadb59b926f",
+            "name": "SIMEM"
+          }
+        ],
+        "variables": [
+          {
+            "description": "Costo promedio ponderado por energ\u00eda de todos los contratos resultantes de las convocatorias p\u00fablicas a las que hace referencia la resoluci\u00f3n CREG 130 de 2019 con destino al mercado regulado",
+            "measurementUnit": "COP/kWh",
+            "variableCode": "PrecioPromPonContratos",
+            "variableName": "Costo promedio ponderado contratos mercado regulado"
+          }
+        ]
+      },
+      "success": true
+    },
+    "status": 200
+  }
+}

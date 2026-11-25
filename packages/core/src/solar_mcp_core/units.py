@@ -20,6 +20,7 @@ USD_PER_KWH = "USD/kWh"
 USD_PER_MONTH = "USD/month"
 USD_PER_WATT = "USD/W"
 CENTS_PER_KWH = "cents/kWh"
+COP_PER_KWH = "COP/kWh"
 DAYS = "days"
 HOURS = "hours"
 YEAR = "year"  # a calendar-year field
