@@ -16,6 +16,8 @@ classifiers = [
 ]
 dependencies = [
     "solar-data-mcp-core>=0.1,<0.2",
+    "solar-data-mcp-nrel>=0.1,<0.2",
+    "tzdata>=2024.1",
     "mcp>=1.26,<2",
     "httpx>=0.27,<1",
     "pydantic>=2.7,<3",
@@ -29,6 +31,7 @@ solar-economics-co-mcp = "solar_mcp_economics_co.server:main"
 
 [tool.uv.sources]
 solar-data-mcp-core = { workspace = true }
+solar-data-mcp-nrel = { workspace = true }
 
 [build-system]
 requires = ["hatchling"]
