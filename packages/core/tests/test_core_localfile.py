@@ -40,3 +40,25 @@ def test_symlink_to_non_data_file_is_rejected(tmp_path: Path) -> None:
     # Resolves to `passwd` (no data extension) — a .csv symlink cannot launder it.
     with pytest.raises(BadInput, match="tabular data file"):
         resolve_local_data_file(str(link))
+
+
+def test_resolve_local_file_guards(tmp_path: Path) -> None:
+    from solar_mcp_core.localfile import resolve_local_file
+
+    good = tmp_path / "a.pdf"
+    good.write_bytes(b"%PDF-1.7 body")
+    assert resolve_local_file(str(good), suffixes=(".pdf",), magic=b"%PDF-") == good.resolve()
+    with pytest.raises(BadInput, match="existing file"):
+        resolve_local_file(str(tmp_path / "x.pdf"), suffixes=(".pdf",))
+    with pytest.raises(BadInput, match="regular file"):
+        resolve_local_file(str(tmp_path), suffixes=(".pdf",))
+    wrong_ext = tmp_path / "a.txt"
+    wrong_ext.write_bytes(b"%PDF-1.7 body")
+    with pytest.raises(BadInput, match="ending in"):
+        resolve_local_file(str(wrong_ext), suffixes=(".pdf",))
+    fake = tmp_path / "b.pdf"
+    fake.write_bytes(b"not a pdf at all")
+    with pytest.raises(BadInput, match="wrong format"):
+        resolve_local_file(str(fake), suffixes=(".pdf",), magic=b"%PDF-")
+    with pytest.raises(BadInput, match="bytes"):
+        resolve_local_file(str(good), suffixes=(".pdf",), max_bytes=3)
