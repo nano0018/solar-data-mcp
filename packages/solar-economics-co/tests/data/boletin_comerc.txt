@@ -1,0 +1,94 @@
+Página | 12
+
+Tabla 3. Grandes Comercializadores  
+N ID Empresa SIGLA EMPRESA MERCADO 
+1 524 ESSA ELECTRIFICADORA DE SANTANDER S.A. E.S.P. Santander 
+2 536 CELSIA COLOMBIA CELSIA COLOMBIA S.A. E.S.P. Cali - Yumbo - Puerto Tejada Tolima Valle Del Cauca 
+3 564 EPM EMPRESAS PÚBLICAS DE MEDELLÍN E.S.P. 
+Antioquia 
+Bogotá-Cundinamarca 
+Cali - Yumbo - Puerto Tejada 
+Tolima 
+Valle Del Cauca 
+4 597 ENEL COLOMBIA ENEL COLOMBIA S.A. E.S.P. Bogotá-Cundinamarca 
+5 2438 EMCALI EMPRESAS MUNICIPALES DE CALI E.S.P. Cali - Yumbo - Puerto Tejada 
+6 48305 CARIBEMAR CARIBEMAR DE LA COSTA S.A.S. E.S.P. Caribe Mar 
+7 48307 AIRE AIR-E S.A.S. E.S.P. Caribe Sol 
+Fuente: Información número de usuarios Bodega O3 (2026) - Cálculo DTGE – SSPD (2026)  
+▪ Grupo 2 – Medianos Comercializadores (200.000 a 749.999 usuarios) 
+Tabla 4. Medianos Comercializadores 
+N ID Empresa SIGLA EMPRESA MERCADO 
+8 500 EBSA EMPRESA DE ENERGÍA DE BOYACÁ S.A. E.S.P. Boyacá 
+9 502 CHEC CENTRAL HIDROELÉCTRICA DE CALDAS S.A. E.S.P. Caldas 
+10 520 CEDENAR CENTRALES ELÉCTRICAS DE NARIÑO S.A. E.S.P. Nariño 
+11 523 EDEQ EMPRESA DE ENERGÍA DE QUINDÍO S.A. E.S.P. Quindío 
+12 600 EMSA ELECTRIFICADORA DEL META S.A. E.S.P. Meta 
+13 604 CENS CENTRALES ELÉCTRICAS DE NORTE DE SANTANDER S.A. E.S.P. Norte de Santander 
+14 1014 ELECTROHUILA ELECTRIFICADORA DEL HUILA S.A. E.S.P. Huila 
+15 2073 EEP EMPRESA DE ENERGÍA DE PEREIRA. E.S.P. 
+Caldas 
+Caribe Sol 
+Cartago 
+Pereira 
+
+Página | 13
+
+N ID Empresa SIGLA EMPRESA MERCADO 
+Valle del 
+Cauca 
+16 23442 CEO COMPAÑÍA ENERGÉTICA DE OCCIDENTE E.S.P. Cauca 
+Fuente: Información número de usuarios Bodega O3 (2026) - Cálculo DTGE – SSPD (2026) 
+ 
+ 
+▪ Grupo 3 – Pequeños y medianos comercializadores (50.000 a 199.999 
+usuarios) 
+Tabla 5. Pequeños y medianos comercializadores 
+N ID Empresa SIGLA EMPRESA MERCADO 
+17 599 ENELAR EMPRESA DE ENERGIA DE ARAUCA Arauca 
+18 
+637 CETSA COMPAÑÍA DE ELECTRICIDAD DE TULUÁ S.A. E.S.P. 
+Tolima 
+19 Tuluá 
+20 Valle del Cauca 
+21 1032 ELECTROCAQUETÁ ELECTRIFICADORA DE CAQUETÁ S.A. E.S.P. Caquetá 
+22 3226 DISPAC EMPRESA DISTRIBUIDORA DEL PACÍFICO S.A. E.S.P. Chocó 
+23 3370 ENERCA EMPRESA DE ENERGÍA DE CASANARE S.A. E.S.P. Casanare 
+Fuente: Información número de usuarios Bodega O3 (2026) - Cálculo DTGE – SSPD (2026) 
+● Grupo 4 – Comercializadores con menos de 50.000 usuarios 
+Tabla 6. Micro Comercializadores con menos de 50.000 usuarios 
+N ID Empresa SIGLA EMPRESA MERCADO 
+ 694* EMEESA 
+EMPRESA MUNICIPAL DE 
+ENERGÍA ELÉCTRICA S.A - 
+E.S.P. 
+Popayán - Puracé 
+24 1737 RUITOQUE RUITOQUE S.A. E.S.P. 
+Ruitoque 
+(Incumbente) Otro 
+Mercados 
+25 1846 EMEVASI 
+EMPRESA DE ENERGÍA DEL 
+VALLE DE SIBUNDOY S.A. 
+E.S.P. 
+Sibundoy 
+26 2016 EE PUTUMAYO EMPRESA DE ENERGÍA DEL PUTUMAYO S.A. E.S.P. Putumayo 
+
+Página | 14
+
+N ID Empresa SIGLA EMPRESA MERCADO 
+27 2371 EEBP EMPRESA DE ENERGÍA DEL BAJO PUTUMAYO S.A. E.S.P. Bajo Putumayo 
+28 3076 ENERGUAVIARE 
+EMPRESA DE ENERGÍA 
+ELÉCTRICA DEL 
+DEPARTAMENTO DEL 
+GUAVIARE E.S.P. 
+Guaviare 
+29 2322 VATIA GENERCAUCA - VATIA Varios Mercados 
+30 3372 ASC INGENIERIA A.S.C. INGENIERÍA SOCIEDAD ANÓNIMA E.S.P. Nariño 
+31 20437 ENERTOTAL ENERTOTAL S.A. E.S.P. Varios Mercados 
+32 27691 QI ENERGY QI ENERGY Varios Mercados 
+33 59850 ENERBIT ENERBIT SAS ESP Varios Mercados 
+34 62071 Enel X Colombia ENEL X COLOMBIA SAS E.S.P. Varios Mercados 
+35 62371 BIA ENERGY BIA ENERGY S.A. E.S.P. Varios Mercados 
+Fuente: Información número de usuarios Bodega O3 (2026) - Cálculo DTGE – SSPD (2026) -*Se 
+excluye teniendo en cuenta el no reporte de información por parte del prestador  

@@ -825,6 +825,15 @@ crypto = [
 ]
 
 [[package]]
+name = "pypdf"
+version = "6.21.4"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/1e/e1/ec8f4d155c997c45917153a5521e60d6ee6389d68abdcbc8e44e564caffc/pypdf-6.21.4.tar.gz", hash = "sha256:c8817e3f888d47a087872ded69812c1ef30cacb871d6e053e0c00bbaf0bc2163", size = 7109255, upload-time = "2026-10-28T17:00:54.81Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/3f/4b/77e8ad4ac42c9d93600f40541a50e9feb3a61d2bbee2d76f659346072051/pypdf-6.21.4-py3-none-any.whl", hash = "sha256:33e4fb41ca352810eb4e9838aa0d82d6888a5f8bf682f43e99cce5faa666255c", size = 410430, upload-time = "2026-10-28T17:00:53.146Z" },
+]
+
+[[package]]
 name = "pytest"
 version = "9.1.1"
 source = { registry = "https://pypi.org/simple" }
@@ -1128,9 +1137,11 @@ name = "solar-data-mcp-economics-co"
 version = "0.1.0"
 source = { editable = "packages/solar-economics-co" }
 dependencies = [
+    { name = "duckdb" },
     { name = "httpx" },
     { name = "mcp" },
     { name = "pydantic" },
+    { name = "pypdf" },
     { name = "solar-data-mcp-core" },
     { name = "solar-data-mcp-nrel" },
     { name = "tzdata" },
@@ -1138,9 +1149,11 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "duckdb", specifier = ">=1.1,<2" },
     { name = "httpx", specifier = ">=0.27,<1" },
     { name = "mcp", specifier = ">=1.26,<2" },
     { name = "pydantic", specifier = ">=2.7,<3" },
+    { name = "pypdf", specifier = ">=5,<7" },
     { name = "solar-data-mcp-core", editable = "packages/core" },
     { name = "solar-data-mcp-nrel", editable = "packages/nrel-solar" },
     { name = "tzdata", specifier = ">=2024.1" },
