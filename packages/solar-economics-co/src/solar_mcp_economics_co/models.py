@@ -7,8 +7,9 @@ request-chunking rules so they are unit-testable without HTTP.
 """
 
 import re
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from typing import Any, Literal
+from zoneinfo import ZoneInfo
 
 from pydantic import BaseModel, ConfigDict, ValidationError, field_validator, model_validator
 from solar_mcp_core.errors import BadInput
@@ -24,7 +25,14 @@ MAX_MONTHLY_CHUNK_DAYS = 731  # XM limit per request for Semanal/Mensual dataset
 # intermediate settlement run; it ranks between TXR and TX2.
 VERSION_PRECEDENCE = ("TXF", "TXR", "TX3", "TX2", "TX1")
 
+BOGOTA = ZoneInfo("America/Bogota")
+
 _MONTH_RE = re.compile(r"^\d{4}-(0[1-9]|1[0-2])$")
+
+
+def bogota_today() -> date:
+    """Today's date in Colombian local time (SiMEM publishes by Bogota calendar day)."""
+    return datetime.now(tz=BOGOTA).date()
 
 
 def version_rank(version: str) -> int:
@@ -120,7 +128,7 @@ class PrecioBolsaQuery(BaseModel):
     def _range(self) -> "PrecioBolsaQuery":
         if self.start_date > self.end_date:
             raise ValueError("start_date must be on or before end_date")
-        if self.end_date > date.today():
+        if self.end_date > bogota_today():
             raise ValueError("end_date must not be in the future")
         if (self.end_date - self.start_date).days + 1 > MAX_BOLSA_DAYS:
             raise ValueError(f"end_date: range must be at most {MAX_BOLSA_DAYS} days")
@@ -146,7 +154,7 @@ class PrecioContratosQuery(BaseModel):
     def _range(self) -> "PrecioContratosQuery":
         if self.start_month > self.end_month:
             raise ValueError("start_month must be on or before end_month")
-        today = date.today()
+        today = bogota_today()
         if self.end_month > date(today.year, today.month, 1):
             raise ValueError("end_month must not be in the future")
         return self

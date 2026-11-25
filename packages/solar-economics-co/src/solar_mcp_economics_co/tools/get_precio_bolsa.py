@@ -1,6 +1,5 @@
 """get_precio_bolsa: precio de bolsa horario (XM SiMEM dataset EC6945)."""
 
-from datetime import date
 from typing import Any
 
 from pydantic import ValidationError
@@ -14,6 +13,7 @@ from solar_mcp_economics_co.models import (
     DEFAULT_VARIABLE,
     MAX_HOURLY_CHUNK_DAYS,
     PrecioBolsaQuery,
+    bogota_today,
     pick_final_versions,
     to_bad_input,
 )
@@ -77,7 +77,7 @@ async def get_precio_bolsa(
             f"Mixed settlement versions in one result ({', '.join(versions)}): recent hours "
             "usually carry a preliminary version that XM may revise."
         )
-    if query.end_date >= date.today():
+    if query.end_date >= bogota_today():
         warnings.append("End date is today: the day's hours may be incomplete or unpublished.")
     return ToolResult(
         data=data,
