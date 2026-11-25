@@ -270,7 +270,7 @@ class RecordingTransport(httpx.AsyncBaseTransport):
 # api_key: PVWatts (`inputs`), EIA (`request`); the rest guard token-header
 # sources (e.g. AHJ) so a future re-record can never commit a live token.
 SECRET_FIELD_NAMES = frozenset(
-    {"api_key", "token", "access_token", "authorization", "x-api-key", "apikey"}
+    {"api_key", "token", "access_token", "authorization", "x-api-key", "apikey", "x-app-token"}
 )
 
 

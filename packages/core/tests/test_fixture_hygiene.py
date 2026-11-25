@@ -11,7 +11,7 @@ FIXTURES = sorted((Path(__file__).parents[3] / "fixtures").glob("*/*.json"))
 # Kept in sync with conftest.SECRET_FIELD_NAMES — any credential-bearing field a
 # source might echo must be scrubbed, not just fields literally named api_key.
 SECRET_FIELD_NAMES = frozenset(
-    {"api_key", "token", "access_token", "authorization", "x-api-key", "apikey"}
+    {"api_key", "token", "access_token", "authorization", "x-api-key", "apikey", "x-app-token"}
 )
 
 

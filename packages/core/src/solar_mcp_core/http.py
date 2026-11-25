@@ -174,6 +174,8 @@ class SolarHttpClient:
                 send_params["api_key"] = api_key
             elif self.config.auth_style == "token_header":
                 headers["Authorization"] = f"Token {api_key}"
+            elif self.config.auth_style == "app_token_header":
+                headers["X-App-Token"] = api_key  # header only: never in URL, cache key or logs
 
         last_detail = "no attempts made"
         for attempt in range(_MAX_ATTEMPTS):

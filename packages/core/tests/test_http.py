@@ -233,3 +233,68 @@ async def test_unauthenticated_source_sends_no_credentials(
     sent = transport.requests[0]
     assert "api_key" not in str(sent.url)
     assert "Authorization" not in sent.headers
+
+
+@pytest.mark.anyio
+async def test_app_token_header_never_reaches_url_cache_or_fixture(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from solar_mcp_core.config import DATOS_GOV_CO
+
+    from conftest import RecordingTransport
+
+    monkeypatch.setenv("DATOS_GOV_CO_APP_TOKEN", "SOCRATATOKEN123")
+    fake = FakeTime()
+    transport = ScriptedTransport([httpx.Response(200, json=[{"a": "1"}])])
+    cache_path = tmp_path / "http.db"
+    client = SolarHttpClient(
+        DATOS_GOV_CO,
+        transport=transport,
+        cache=HttpCache(path=cache_path, clock=fake.clock),
+        bucket=TokenBucket.per_hour(1000, clock=fake.clock, sleep=fake.sleep),
+        sleep=fake.sleep,
+    )
+    result = await client.get_json("/resource/x.json", {"$limit": 1})
+    await client.aclose()
+    sent = transport.requests[0]
+    assert sent.headers["X-App-Token"] == "SOCRATATOKEN123"
+    assert "SOCRATATOKEN123" not in str(sent.url)
+    assert "SOCRATATOKEN123" not in result.url
+    for db_file in tmp_path.glob("http.db*"):
+        assert b"SOCRATATOKEN123" not in db_file.read_bytes()
+
+    # Recording path: the written fixture holds the key + body only, never headers.
+    recording = RecordingTransport(tmp_path / "fixtures")
+    recording.inner = ScriptedTransport([httpx.Response(200, json=[{"a": "1"}])])  # type: ignore[assignment]
+    live = SolarHttpClient(
+        DATOS_GOV_CO,
+        transport=recording,
+        cache=HttpCache(path=tmp_path / "rec.db", clock=fake.clock),
+        bucket=TokenBucket.per_hour(1000, clock=fake.clock, sleep=fake.sleep),
+        sleep=fake.sleep,
+    )
+    await live.get_json("/resource/x.json", {"$limit": 1})
+    await live.aclose()
+    written = list((tmp_path / "fixtures" / "datosgovco").glob("*.json"))
+    assert len(written) == 1
+    assert "SOCRATATOKEN123" not in written[0].read_text()
+
+
+@pytest.mark.anyio
+async def test_app_token_header_omitted_without_key(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from solar_mcp_core.config import DATOS_GOV_CO
+
+    monkeypatch.delenv("DATOS_GOV_CO_APP_TOKEN", raising=False)
+    fake = FakeTime()
+    transport = ScriptedTransport([httpx.Response(200, json=[])])
+    client = SolarHttpClient(
+        DATOS_GOV_CO,
+        transport=transport,
+        cache=HttpCache(path=tmp_path / "http.db", clock=fake.clock),
+        bucket=TokenBucket.per_hour(1000, clock=fake.clock, sleep=fake.sleep),
+        sleep=fake.sleep,
+    )
+    await client.get_json("/resource/x.json", {"$limit": 1})
+    assert "X-App-Token" not in transport.requests[0].headers

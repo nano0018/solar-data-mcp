@@ -16,7 +16,7 @@ from pydantic import BaseModel, Field
 CACHE_DIR_ENV = "SOLAR_DATA_MCP_CACHE_DIR"
 DEBUG_ENV = "SOLAR_DATA_MCP_DEBUG"
 
-AuthStyle = Literal["api_key_param", "token_header", "none"]
+AuthStyle = Literal["api_key_param", "token_header", "app_token_header", "none"]
 
 
 class SourceConfig(BaseModel):
@@ -144,9 +144,35 @@ SIMEM = SourceConfig(
     ping_params={"datasetid": "A8F4C0", "startdate": "2026-10-01", "enddate": "2026-10-31"},
 )
 
+DATOS_GOV_CO = SourceConfig(
+    name="datosgovco",
+    base_url="https://www.datos.gov.co",
+    api_key_env="DATOS_GOV_CO_APP_TOKEN",
+    auth_style="app_token_header",
+    required=False,  # works without a token at a shared rate limit
+    rate_limit_per_hour=1000,
+    cache_ttl_seconds=30 * 86400,
+    license_note="datos.gov.co (Socrata) — Superservicios SUI, datos abiertos",
+    docs_url="https://dev.socrata.com/docs/endpoints",
+    signup_url="https://www.datos.gov.co/profile/edit/developer_settings",
+    ping_path="/resource/td8k-vhq9.json",
+    ping_params={"$limit": 1},
+)
+
 SOURCES: dict[str, SourceConfig] = {
     config.name: config
-    for config in (NREL, OPENEI, EIA, DSIRE, USPVDB, AHJ, TRACKING_THE_SUN, SOLARTRACE, SIMEM)
+    for config in (
+        NREL,
+        OPENEI,
+        EIA,
+        DSIRE,
+        USPVDB,
+        AHJ,
+        TRACKING_THE_SUN,
+        SOLARTRACE,
+        SIMEM,
+        DATOS_GOV_CO,
+    )
 }
 
 
